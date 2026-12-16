@@ -208,6 +208,14 @@
      "fails": 0
     },
     {
+     "url": "http://stream.expres.sk/128.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": false,
+     "verified": true,
+     "fails": 0
+    },
+    {
      "url": "https://stream.bauermedia.sk/best-of-90s-hi.aac",
      "kbps": 96,
      "type": "audio/aac",
@@ -225,14 +233,6 @@
     },
     {
      "url": "https://stream.bauermedia.sk/lovesongs-hi.aac",
-     "kbps": 95,
-     "type": "audio/aac",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    },
-    {
-     "url": "https://stream.bauermedia.sk/millennials-hi.aac",
      "kbps": 95,
      "type": "audio/aac",
      "https": true,
@@ -267,7 +267,7 @@
      "fails": 0
     },
     {
-     "url": "https://stream.bauermedia.sk/fitness-hi.aac",
+     "url": "https://stream.bauermedia.sk/zvuk-ulice-hi.aac",
      "kbps": 95,
      "type": "audio/aac",
      "https": true,
@@ -275,7 +275,7 @@
      "fails": 0
     },
     {
-     "url": "https://stream.bauermedia.sk/zvuk-ulice-hi.aac",
+     "url": "https://stream.bauermedia.sk/fitness-hi.aac",
      "kbps": 95,
      "type": "audio/aac",
      "https": true,
@@ -405,7 +405,7 @@
    "okDays": 47,
    "urls": [
     {
-     "url": "https://stream.funradio.sk:8000/chill128.mp3",
+     "url": "https://stream.funradio.sk:8000/xmas128.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
@@ -413,7 +413,7 @@
      "fails": 0
     },
     {
-     "url": "https://stream.funradio.sk:8000/xmas128.mp3",
+     "url": "https://stream.funradio.sk:8000/chill128.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
@@ -824,7 +824,7 @@
      "fails": 0
     },
     {
-     "url": "https://ice6.somafm.com/lush-128-mp3",
+     "url": "https://ice4.somafm.com/lush-128-mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
@@ -909,7 +909,7 @@
      "fails": 0
     },
     {
-     "url": "https://ice6.somafm.com/secretagent-32-aac",
+     "url": "https://ice4.somafm.com/secretagent-32-aac",
      "kbps": 32,
      "type": "audio/aac",
      "https": true,
@@ -953,7 +953,7 @@
      "fails": 0
     },
     {
-     "url": "https://ice6.somafm.com/deepspaceone-128-aac",
+     "url": "https://ice4.somafm.com/deepspaceone-128-aac",
      "kbps": 128,
      "type": "audio/aac",
      "https": true,
@@ -1005,7 +1005,7 @@
      "fails": 0
     },
     {
-     "url": "https://ice6.somafm.com/dronezone-256-mp3",
+     "url": "https://ice4.somafm.com/dronezone-256-mp3",
      "kbps": 256,
      "type": "audio/mpeg",
      "https": true,
@@ -1080,7 +1080,7 @@
      "fails": 0
     },
     {
-     "url": "https://ice2.somafm.com/indiepop-64-aac",
+     "url": "https://ice4.somafm.com/indiepop-64-aac",
      "kbps": 64,
      "type": "audio/aac",
      "https": true,
@@ -1357,6 +1357,25 @@
    ]
   },
   {
+   "id": "n-fun-vianoce",
+   "group": "sk",
+   "name": "Fun Rádio Vianoce",
+   "curated": false,
+   "firstSeen": "2026-12-05",
+   "lastOkDate": "2026-12-16",
+   "okDays": 10,
+   "urls": [
+    {
+     "url": "https://stream.funradio.sk:8000/xmas128.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
    "id": "n-fun-chill",
    "group": "sk",
    "name": "Fun Radio  Chill",
@@ -1432,25 +1451,6 @@
    ]
   },
   {
-   "id": "n-fun-vianoce",
-   "group": "sk",
-   "name": "Fun Rádio Vianoce",
-   "curated": false,
-   "firstSeen": "2026-12-05",
-   "lastOkDate": "2026-12-16",
-   "okDays": 10,
-   "urls": [
-    {
-     "url": "https://stream.funradio.sk:8000/xmas128.mp3",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-sro8-litera",
    "group": "sk",
    "name": "SRo8 Rádio Litera",
@@ -1461,6 +1461,25 @@
    "urls": [
     {
      "url": "http://icecast.stv.livebox.sk/litera_128.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-sro2-regina-stred",
+   "group": "sk",
+   "name": "SRo2 Rádio Regina Stred",
+   "curated": false,
+   "firstSeen": "2026-10-28",
+   "lastOkDate": "2026-12-16",
+   "okDays": 47,
+   "urls": [
+    {
+     "url": "http://icecast.stv.livebox.sk/regina-bb_128.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": false,
@@ -1483,25 +1502,6 @@
      "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-sro2-regina-stred",
-   "group": "sk",
-   "name": "SRo2 Rádio Regina Stred",
-   "curated": false,
-   "firstSeen": "2026-10-28",
-   "lastOkDate": "2026-12-16",
-   "okDays": 47,
-   "urls": [
-    {
-     "url": "http://icecast.stv.livebox.sk/regina-bb_128.mp3",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": false,
      "verified": true,
      "fails": 0
     }
@@ -1573,6 +1573,25 @@
    ]
   },
   {
+   "id": "n-fit-family",
+   "group": "sk",
+   "name": "Fit family Radio",
+   "curated": false,
+   "firstSeen": "2026-11-05",
+   "lastOkDate": "2026-12-16",
+   "okDays": 38,
+   "urls": [
+    {
+     "url": "https://solid67.streamupsolutions.com/proxy/reqsithw/stream",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
    "id": "n-sro2-regina-zapad",
    "group": "sk",
    "name": "SRo2 Rádio Regina Západ",
@@ -1611,44 +1630,6 @@
    ]
   },
   {
-   "id": "n-fit-family",
-   "group": "sk",
-   "name": "Fit family Radio",
-   "curated": false,
-   "firstSeen": "2026-11-05",
-   "lastOkDate": "2026-12-16",
-   "okDays": 38,
-   "urls": [
-    {
-     "url": "https://solid67.streamupsolutions.com/proxy/reqsithw/stream",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-sro9-junior-256k",
-   "group": "sk",
-   "name": "SRo9 Rádio Junior (256k)",
-   "curated": false,
-   "firstSeen": "2026-10-28",
-   "lastOkDate": "2026-12-16",
-   "okDays": 47,
-   "urls": [
-    {
-     "url": "http://live.slovakradio.sk:8000/Junior_256.mp3",
-     "kbps": 256,
-     "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-detske",
    "group": "sk",
    "name": "Detské Rádio",
@@ -1676,6 +1657,25 @@
    ]
   },
   {
+   "id": "n-sro9-junior-256k",
+   "group": "sk",
+   "name": "SRo9 Rádio Junior (256k)",
+   "curated": false,
+   "firstSeen": "2026-10-28",
+   "lastOkDate": "2026-12-16",
+   "okDays": 47,
+   "urls": [
+    {
+     "url": "http://live.slovakradio.sk:8000/Junior_256.mp3",
+     "kbps": 256,
+     "type": "audio/mpeg",
+     "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
    "id": "n-fun-80-90",
    "group": "sk",
    "name": "FUN RÁDIO 80-90",
@@ -1686,25 +1686,6 @@
    "urls": [
     {
      "url": "http://stream.funradio.sk:8000/80-90-128.mp3",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-beta-80-90",
-   "group": "sk",
-   "name": "RÁDIO BETA 80-90",
-   "curated": false,
-   "firstSeen": "2026-11-03",
-   "lastOkDate": "2026-12-16",
-   "okDays": 40,
-   "urls": [
-    {
-     "url": "http://109.71.67.102:8000/beta_80a90.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": false,
@@ -1727,6 +1708,25 @@
      "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-beta-80-90",
+   "group": "sk",
+   "name": "RÁDIO BETA 80-90",
+   "curated": false,
+   "firstSeen": "2026-11-03",
+   "lastOkDate": "2026-12-16",
+   "okDays": 40,
+   "urls": [
+    {
+     "url": "http://109.71.67.102:8000/beta_80a90.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": false,
      "verified": true,
      "fails": 0
     }
@@ -1771,6 +1771,25 @@
    ]
   },
   {
+   "id": "n-sro1-slovensko",
+   "group": "sk",
+   "name": "SRo1 Rádio Slovensko",
+   "curated": false,
+   "firstSeen": "2026-10-28",
+   "lastOkDate": "2026-12-16",
+   "okDays": 47,
+   "urls": [
+    {
+     "url": "http://live.slovakradio.sk:8000/Slovensko_128.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
    "id": "n-basavel",
    "group": "sk",
    "name": "Radio Basavel",
@@ -1790,25 +1809,6 @@
    ]
   },
   {
-   "id": "n-sro9-junior",
-   "group": "sk",
-   "name": "SRo9 Rádio Junior",
-   "curated": false,
-   "firstSeen": "2026-11-02",
-   "lastOkDate": "2026-12-16",
-   "okDays": 42,
-   "urls": [
-    {
-     "url": "http://live.slovakradio.sk:8000/Junior_128.mp3",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-fun-cz",
    "group": "sk",
    "name": "Fun Radio CZ",
@@ -1819,6 +1819,25 @@
    "urls": [
     {
      "url": "http://stream.funradio.sk:8000/cs128.mp3",
+     "kbps": 128,
+     "type": "audio/mpeg",
+     "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-sro9-junior",
+   "group": "sk",
+   "name": "SRo9 Rádio Junior",
+   "curated": false,
+   "firstSeen": "2026-11-02",
+   "lastOkDate": "2026-12-16",
+   "okDays": 42,
+   "urls": [
+    {
+     "url": "http://live.slovakradio.sk:8000/Junior_128.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": false,
@@ -1847,25 +1866,6 @@
    ]
   },
   {
-   "id": "n-jazz",
-   "group": "sk",
-   "name": "Rádio Jazz",
-   "curated": false,
-   "firstSeen": "2026-11-09",
-   "lastOkDate": "2026-12-16",
-   "okDays": 33,
-   "urls": [
-    {
-     "url": "http://stream.sepia.sk:8000/jazz128.mp3",
-     "kbps": 128,
-     "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-897",
    "group": "sk",
    "name": "897",
@@ -1878,6 +1878,25 @@
      "url": "https://c34.radioboss.fm:8106/stream",
      "kbps": 128,
      "type": "audio/mpeg",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-relax-international",
+   "group": "sk",
+   "name": "Rádio Relax International",
+   "curated": false,
+   "firstSeen": "2026-11-04",
+   "lastOkDate": "2026-12-16",
+   "okDays": 40,
+   "urls": [
+    {
+     "url": "https://stream.relaxfm.ee/international",
+     "kbps": 96,
+     "type": "audio/aac",
      "https": true,
      "verified": true,
      "fails": 0
@@ -1923,19 +1942,38 @@
    ]
   },
   {
-   "id": "n-sro1-slovensko",
+   "id": "n-jazz",
    "group": "sk",
-   "name": "SRo1 Rádio Slovensko",
+   "name": "Rádio Jazz",
    "curated": false,
-   "firstSeen": "2026-10-28",
+   "firstSeen": "2026-11-09",
    "lastOkDate": "2026-12-16",
-   "okDays": 47,
+   "okDays": 33,
    "urls": [
     {
-     "url": "http://live.slovakradio.sk:8000/Slovensko_128.mp3",
+     "url": "http://stream.sepia.sk:8000/jazz128.mp3",
      "kbps": 128,
      "type": "audio/mpeg",
      "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-folk",
+   "group": "sk",
+   "name": "Rádio Folk",
+   "curated": false,
+   "firstSeen": "2026-11-01",
+   "lastOkDate": "2026-12-16",
+   "okDays": 43,
+   "urls": [
+    {
+     "url": "https://mpc1.mediacp.eu/stream/demo2",
+     "kbps": 192,
+     "type": "audio/mpeg",
+     "https": true,
      "verified": true,
      "fails": 0
     }
@@ -1988,25 +2026,6 @@
    ]
   },
   {
-   "id": "n-relax-international",
-   "group": "sk",
-   "name": "Rádio Relax International",
-   "curated": false,
-   "firstSeen": "2026-11-04",
-   "lastOkDate": "2026-12-16",
-   "okDays": 40,
-   "urls": [
-    {
-     "url": "https://stream.relaxfm.ee/international",
-     "kbps": 96,
-     "type": "audio/aac",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-melody-ceskoslovenska-diskoteka",
    "group": "sk",
    "name": "Melody - Československá diskotéka",
@@ -2026,17 +2045,36 @@
    ]
   },
   {
-   "id": "n-folk",
+   "id": "n-rock-grunge-90s",
    "group": "sk",
-   "name": "Rádio Folk",
+   "name": "Rádio ROCK - Grunge 90s",
    "curated": false,
-   "firstSeen": "2026-11-01",
+   "firstSeen": "2026-11-15",
    "lastOkDate": "2026-12-16",
-   "okDays": 43,
+   "okDays": 29,
    "urls": [
     {
-     "url": "https://mpc1.mediacp.eu/stream/demo2",
-     "kbps": 192,
+     "url": "https://stream.bauermedia.sk/grunge-90s-hi.aac",
+     "kbps": 95,
+     "type": "audio/aac",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-80s-90s-party-mix",
+   "group": "sk",
+   "name": "80s 90s Party Mix Radio",
+   "curated": false,
+   "firstSeen": "2026-12-03",
+   "lastOkDate": "2026-12-16",
+   "okDays": 12,
+   "urls": [
+    {
+     "url": "https://stream.zeno.fm/b4wkbpdn6s8uv",
+     "kbps": 128,
      "type": "audio/mpeg",
      "https": true,
      "verified": true,
@@ -2064,17 +2102,17 @@
    ]
   },
   {
-   "id": "n-80s-90s-party-mix",
+   "id": "n-subfm",
    "group": "sk",
-   "name": "80s 90s Party Mix Radio",
+   "name": "SubFM",
    "curated": false,
-   "firstSeen": "2026-12-03",
+   "firstSeen": "2026-11-05",
    "lastOkDate": "2026-12-16",
-   "okDays": 12,
+   "okDays": 39,
    "urls": [
     {
-     "url": "https://stream.zeno.fm/b4wkbpdn6s8uv",
-     "kbps": 128,
+     "url": "https://stream.subfm.sk/subfm",
+     "kbps": null,
      "type": "audio/mpeg",
      "https": true,
      "verified": true,
@@ -2102,38 +2140,19 @@
    ]
   },
   {
-   "id": "n-subfm",
+   "id": "n-funradio-milenialky",
    "group": "sk",
-   "name": "SubFM",
+   "name": "Funrádio Mileniálky",
    "curated": false,
-   "firstSeen": "2026-11-05",
+   "firstSeen": "2026-11-03",
    "lastOkDate": "2026-12-16",
-   "okDays": 39,
+   "okDays": 41,
    "urls": [
     {
-     "url": "https://stream.subfm.sk/subfm",
-     "kbps": null,
+     "url": "http://stream.funradio.sk:8000/milenialky128.mp3",
+     "kbps": 128,
      "type": "audio/mpeg",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-rock-grunge-90s",
-   "group": "sk",
-   "name": "Rádio ROCK - Grunge 90s",
-   "curated": false,
-   "firstSeen": "2026-11-15",
-   "lastOkDate": "2026-12-16",
-   "okDays": 29,
-   "urls": [
-    {
-     "url": "https://stream.bauermedia.sk/grunge-90s-hi.aac",
-     "kbps": 95,
-     "type": "audio/aac",
-     "https": true,
+     "https": false,
      "verified": true,
      "fails": 0
     }
@@ -2159,18 +2178,18 @@
    ]
   },
   {
-   "id": "n-suita",
+   "id": "n-melody-best-of-80s",
    "group": "sk",
-   "name": "Radio Suita",
+   "name": "Melody - Best Of 80s",
    "curated": false,
-   "firstSeen": "2026-11-03",
+   "firstSeen": "2026-11-08",
    "lastOkDate": "2026-12-16",
-   "okDays": 41,
+   "okDays": 36,
    "urls": [
     {
-     "url": "https://radioserver.online/proxy/radiosuita/radiosuita.mp3",
-     "kbps": 192,
-     "type": "audio/mpeg",
+     "url": "https://stream.bauermedia.sk/best-of-80s-hi.aac",
+     "kbps": 96,
+     "type": "audio/aac",
      "https": true,
      "verified": true,
      "fails": 0
@@ -2178,37 +2197,18 @@
    ]
   },
   {
-   "id": "n-funradio-milenialky",
+   "id": "n-laskaro",
    "group": "sk",
-   "name": "Funrádio Mileniálky",
+   "name": "Rádio LASKARO",
    "curated": false,
-   "firstSeen": "2026-11-03",
+   "firstSeen": "2026-11-09",
    "lastOkDate": "2026-12-16",
-   "okDays": 41,
+   "okDays": 35,
    "urls": [
     {
-     "url": "http://stream.funradio.sk:8000/milenialky128.mp3",
-     "kbps": 128,
+     "url": "https://servidor38-1.brlogic.com:7204/live",
+     "kbps": 192,
      "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-sity",
-   "group": "sk",
-   "name": "Rádio Sity",
-   "curated": false,
-   "firstSeen": "2026-11-01",
-   "lastOkDate": "2026-12-16",
-   "okDays": 43,
-   "urls": [
-    {
-     "url": "https://radiosity.online:8000/aac",
-     "kbps": 64,
-     "type": "audio/aac",
      "https": true,
      "verified": true,
      "fails": 0
@@ -2229,6 +2229,63 @@
      "kbps": 128,
      "type": "audio/mpeg",
      "https": false,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-suita",
+   "group": "sk",
+   "name": "Radio Suita",
+   "curated": false,
+   "firstSeen": "2026-11-03",
+   "lastOkDate": "2026-12-16",
+   "okDays": 41,
+   "urls": [
+    {
+     "url": "https://radioserver.online/proxy/radiosuita/radiosuita.mp3",
+     "kbps": 192,
+     "type": "audio/mpeg",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-melody-najkrajsie-sladaky",
+   "group": "sk",
+   "name": "Melody - Najkrajšie slaďáky",
+   "curated": false,
+   "firstSeen": "2026-11-10",
+   "lastOkDate": "2026-12-16",
+   "okDays": 34,
+   "urls": [
+    {
+     "url": "https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac",
+     "kbps": 96,
+     "type": "audio/aac",
+     "https": true,
+     "verified": true,
+     "fails": 0
+    }
+   ]
+  },
+  {
+   "id": "n-sity",
+   "group": "sk",
+   "name": "Rádio Sity",
+   "curated": false,
+   "firstSeen": "2026-11-01",
+   "lastOkDate": "2026-12-16",
+   "okDays": 43,
+   "urls": [
+    {
+     "url": "https://radiosity.online:8000/aac",
+     "kbps": 64,
+     "type": "audio/aac",
+     "https": true,
      "verified": true,
      "fails": 0
     }
@@ -2311,19 +2368,19 @@
    ]
   },
   {
-   "id": "n-melody-best-of-80s",
+   "id": "n-mirjam-maria-felvidek",
    "group": "sk",
-   "name": "Melody - Best Of 80s",
+   "name": "Mirjam Rádio - Mária Rádió Felvidék",
    "curated": false,
-   "firstSeen": "2026-11-08",
+   "firstSeen": "2026-11-10",
    "lastOkDate": "2026-12-16",
-   "okDays": 36,
+   "okDays": 34,
    "urls": [
     {
-     "url": "https://stream.bauermedia.sk/best-of-80s-hi.aac",
+     "url": "http://193.87.81.131:8081/MariaRadioFelvidek",
      "kbps": 96,
-     "type": "audio/aac",
-     "https": true,
+     "type": "audio/mpeg",
+     "https": false,
      "verified": true,
      "fails": 0
     }
@@ -2349,16 +2406,16 @@
    ]
   },
   {
-   "id": "n-melody-najkrajsie-sladaky",
+   "id": "n-rock-classic-rock",
    "group": "sk",
-   "name": "Melody - Najkrajšie slaďáky",
+   "name": "Rádio ROCK - Classic Rock",
    "curated": false,
    "firstSeen": "2026-11-10",
    "lastOkDate": "2026-12-16",
    "okDays": 34,
    "urls": [
     {
-     "url": "https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac",
+     "url": "https://stream.bauermedia.sk/classic-rock-hi.aac",
      "kbps": 96,
      "type": "audio/aac",
      "https": true,
@@ -2387,25 +2444,6 @@
    ]
   },
   {
-   "id": "n-rock-classic-rock",
-   "group": "sk",
-   "name": "Rádio ROCK - Classic Rock",
-   "curated": false,
-   "firstSeen": "2026-11-10",
-   "lastOkDate": "2026-12-16",
-   "okDays": 34,
-   "urls": [
-    {
-     "url": "https://stream.bauermedia.sk/classic-rock-hi.aac",
-     "kbps": 96,
-     "type": "audio/aac",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
    "id": "n-80s-90s-party",
    "group": "sk",
    "name": "80s 90s Party Radio",
@@ -2417,25 +2455,6 @@
     {
      "url": "https://stream.zeno.fm/bdh16ndn6s8uv",
      "kbps": 128,
-     "type": "audio/mpeg",
-     "https": true,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-laskaro",
-   "group": "sk",
-   "name": "Rádio LASKARO",
-   "curated": false,
-   "firstSeen": "2026-11-09",
-   "lastOkDate": "2026-12-16",
-   "okDays": 35,
-   "urls": [
-    {
-     "url": "https://servidor38-1.brlogic.com:7204/live",
-     "kbps": 192,
      "type": "audio/mpeg",
      "https": true,
      "verified": true,
@@ -2569,25 +2588,6 @@
     {
      "url": "http://icecast.stv.livebox.sk/rsi_128.mp3",
      "kbps": 128,
-     "type": "audio/mpeg",
-     "https": false,
-     "verified": true,
-     "fails": 0
-    }
-   ]
-  },
-  {
-   "id": "n-mirjam-maria-felvidek",
-   "group": "sk",
-   "name": "Mirjam Rádio - Mária Rádió Felvidék",
-   "curated": false,
-   "firstSeen": "2026-11-10",
-   "lastOkDate": "2026-12-16",
-   "okDays": 34,
-   "urls": [
-    {
-     "url": "http://193.87.81.131:8081/MariaRadioFelvidek",
-     "kbps": 96,
      "type": "audio/mpeg",
      "https": false,
      "verified": true,
